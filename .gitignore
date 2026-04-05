@@ -1,0 +1,42 @@
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook configurations
+.ipynb_checkpoints/
+
+# Virtual Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# Data (Ignores all massive raw datasets)
+data/
+*.csv
+*.json
+*.tsv
+*.parquet
+*.h5
+*.zip
+*.tar.gz
+
+# Model Artifacts (Ignores massive model weights)
+Models/
+models/
+lagged_do_generic_model.pkl
+catboost_info/
+
+# Deployment Repository
+# Note: Since Deployment is its own git repo, git will naturally see it as a 'submodule'. 
+# Uncomment the line below if you never want the main repo to even look at the Deployment folder.
+# Deployment/
