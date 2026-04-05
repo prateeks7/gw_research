@@ -1,0 +1,77 @@
+Loaded Data Shape: (179421, 208)
+
+=== Top 20 sites with MAXIMUM DO data ===
+                               DO
+MonitoringLocationIdentifier     
+WIYOT_WQX-RWW-1               361
+WIYOT_WQX-RWW-2               343
+USGS-380051097335501          226
+USGS-433002113021701          199
+21FLSJWM-OW-SJR-1             147
+21FLGW_WQX-1931               145
+21FLGW_WQX-38621              145
+21FLGW_WQX-245                143
+21FLGW_WQX-131                143
+21FLGW_WQX-3490               140
+21FLGW_WQX-91                 137
+21FLGW_WQX-313                136
+21FLGW_WQX-67                 134
+21FLGW_WQX-3109               133
+21FLGW_WQX-6490               132
+21FLGW_WQX-2793               132
+21FLGW_WQX-1100               131
+21FLGW_WQX-736                130
+21FLGW_WQX-2465               129
+21FLGW_WQX-996                129
+
+=== Top 20 sites with MAXIMUM overall analyte data ===
+                              Total_Analyte_Data   DO  ...  Phosphorus  Ammonia
+MonitoringLocationIdentifier                           ...                     
+WIYOT_WQX-RWW-1                             1450  361  ...           0        0
+WIYOT_WQX-RWW-2                             1382  343  ...           0        0
+USGS-380051097335501                        1194  226  ...          93       93
+USGS-433002113021701                         817  199  ...           0        2
+21FLSJWM-OW-SJR-1                            726  147  ...           0        0
+21FLGW_WQX-67                                721  134  ...          62       62
+21FLGW_WQX-38621                             714  145  ...          45       45
+21FLGW_WQX-1931                              712  145  ...          44       44
+21FLGW_WQX-131                               706  143  ...          44       45
+21FLGW_WQX-245                               706  143  ...          45       45
+21FLGW_WQX-3490                              698  140  ...          46       46
+21FLGW_WQX-91                                677  137  ...          43       43
+21FLGW_WQX-313                               673  136  ...          43       43
+21FLGW_WQX-3109                              670  133  ...          46       46
+21FLGW_WQX-2793                              663  132  ...          45       45
+21FLGW_WQX-1100                              662  131  ...          46       46
+21FLGW_WQX-6490                              662  132  ...          45       45
+21FLGW_WQX-7934                              653  128  ...          47       47
+21FLGW_WQX-996                               651  129  ...          45       45
+21FLGW_WQX-2465                              648  129  ...          44       44
+
+[20 rows x 9 columns]
+
+=== Top 20 sites with good DO AND good other analyte data ===
+                               DO  Water_Temp  ...  Ammonia  Total_Analyte_Data
+MonitoringLocationIdentifier                   ...                             
+WIYOT_WQX-RWW-1               361         361  ...        0                1450
+WIYOT_WQX-RWW-2               343         343  ...        0                1382
+USGS-380051097335501          226         226  ...       93                1194
+USGS-433002113021701          199         199  ...        2                 817
+21FLSJWM-OW-SJR-1             147         147  ...        0                 726
+21FLGW_WQX-38621              145         145  ...       45                 714
+21FLGW_WQX-1931               145         145  ...       44                 712
+21FLGW_WQX-245                143         143  ...       45                 706
+21FLGW_WQX-131                143         143  ...       45                 706
+21FLGW_WQX-67                 134         134  ...       62                 721
+21FLGW_WQX-3490               140         140  ...       46                 698
+21FLGW_WQX-91                 137         137  ...       43                 677
+21FLGW_WQX-313                136         136  ...       43                 673
+21FLGW_WQX-3109               133         133  ...       46                 670
+21FLGW_WQX-2793               132         132  ...       45                 663
+21FLGW_WQX-6490               132         131  ...       45                 662
+21FLGW_WQX-1100               131         131  ...       46                 662
+21FLGW_WQX-736                130         130  ...       43                 648
+21FLGW_WQX-996                129         129  ...       45                 651
+21FLGW_WQX-2465               129         129  ...       44                 648
+
+[20 rows x 9 columns]

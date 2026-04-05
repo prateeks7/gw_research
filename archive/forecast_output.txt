@@ -1,0 +1,37 @@
+Loading data from filtered_DO_18GB.csv (No caching)...
+Generating Lag Features...
+
+--- Starting Hyperparameter Tuning (Forecast Model) ---
+
+Running Experiment: 0_Original_Notebook_Params
+Params: {'max_depth': 7, 'learning_rate': 0.05, 'n_estimators': 500, 'min_child_weight': 3, 'subsample': 0.8, 'colsample_bytree': 0.8, 'gamma': 0.1, 'random_state': 64, 'n_jobs': -1}
+Result -> Val RMSE: 2.2042 | Test RMSE: 2.2248 | R2: 0.5701 | Time: 8.9s
+
+Running Experiment: 2_Shallow_Fast
+Params: {'max_depth': 5, 'learning_rate': 0.1, 'n_estimators': 500, 'min_child_weight': 5, 'subsample': 0.8, 'colsample_bytree': 0.8, 'gamma': 0.5}
+Result -> Val RMSE: 2.2361 | Test RMSE: 2.2583 | R2: 0.5575 | Time: 6.4s
+
+Running Experiment: 3_Deep_Conservative
+Params: {'max_depth': 9, 'learning_rate': 0.03, 'n_estimators': 800, 'min_child_weight': 7, 'subsample': 0.7, 'colsample_bytree': 0.7, 'gamma': 0.1, 'reg_lambda': 5.0}
+Result -> Val RMSE: 2.1569 | Test RMSE: 2.1796 | R2: 0.5883 | Time: 19.4s
+
+Running Experiment: 4_High_Regularization
+Params: {'max_depth': 7, 'learning_rate': 0.05, 'n_estimators': 500, 'min_child_weight': 7, 'subsample': 0.8, 'colsample_bytree': 0.8, 'gamma': 1.0, 'reg_alpha': 10.0, 'reg_lambda': 10.0}
+Result -> Val RMSE: 2.2096 | Test RMSE: 2.2310 | R2: 0.5680 | Time: 8.9s
+
+Running Experiment: 5_Feature_Dropout
+Params: {'max_depth': 7, 'learning_rate': 0.05, 'n_estimators': 500, 'min_child_weight': 5, 'subsample': 0.8, 'colsample_bytree': 0.5, 'gamma': 0.1}
+Result -> Val RMSE: 2.2142 | Test RMSE: 2.2370 | R2: 0.5662 | Time: 8.6s
+
+Running Experiment: 6_High_Randomness
+Params: {'max_depth': 7, 'learning_rate': 0.05, 'n_estimators': 500, 'min_child_weight': 3, 'subsample': 0.6, 'colsample_bytree': 0.6, 'gamma': 0.5}
+Result -> Val RMSE: 2.2135 | Test RMSE: 2.2342 | R2: 0.5665 | Time: 5.8s
+
+=== TUNING COMPLETE ===
+Top 3 Configurations by RMSE:
+                   Experiment  Val_RMSE    Val_R2
+2         3_Deep_Conservative  2.156947  0.588314
+0  0_Original_Notebook_Params  2.204238  0.570064
+3       4_High_Regularization  2.209649  0.567951
+
+Full results saved to forecast_hyperparam_results.csv
